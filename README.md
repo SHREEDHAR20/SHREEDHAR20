@@ -38,7 +38,7 @@ I'm currently strengthening my skills in Data Engineering, focusing on building 
 
 - **Email:** [mshreedhar6@gmail.com](mailto:mshreedhar6@gmail.com)
 - **GitHub:** [@SHREEDHAR20](https://github.com/SHREEDHAR20)
-- **LinkedIn:** [Add your LinkedIn profile URL here]
+- **LinkedIn:** [Mshreedhar](https://www.linkedin.com/in/m-shreedhar-9476032b6/)
 
 ---
 
