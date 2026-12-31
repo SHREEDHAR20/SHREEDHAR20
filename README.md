@@ -1,12 +1,45 @@
-- 👋 Hi, I’m @SHREEDHAR20
-- 👀 I’m interested in programming and IT.
-- 🌱 I’m currently learning Python and data anaytics
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me mshreedhar6@gmail.com
-- 😄 Pronouns: HE/HIM
-- ⚡ Fun fact: ...
+# Hi, I'm M Shreedhar 👋
 
-<!---
-SHREEDHAR20/SHREEDHAR20 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Data & Business Intelligence | SQL | Python | Power BI | Data Engineering
+
+I'm an MCA graduate specializing in Data Analytics, with hands-on experience in Business Intelligence, data analysis, SQL-based reporting, and workflow automation.
+
+During my internship at **Jana Small Finance Bank**, I worked with banking and financial data, automated 15+ reports, and developed Power BI dashboards to support business reporting and decision-making.
+
+I'm currently strengthening my skills in Data Engineering, focusing on building efficient data pipelines, data processing workflows, and scalable data solutions.
+
+---
+
+### 💻 Technical Skills
+
+- **Programming:** Python, SQL, C
+- **Business Intelligence:** Power BI, DAX, Power Query
+- **Data Engineering:** ETL, Apache Airflow, PySpark, Kafka
+- **Databases:** MySQL, DB2, Cassandra
+- **Tools:** Git, GitHub, DBeaver, KNIME, VS Code
+- **Cloud:** AWS (Learning)
+
+### 🚀 Featured Projects
+
+- **SupplyChain360:** Interactive Power BI dashboard analysing sales, profitability, customer behaviour, product performance, and logistics.
+- **DiaHeart Care:** Predictive healthcare application using machine learning for heart disease and diabetes risk prediction.
+- **E-Commerce Customer Intelligence:** Customer segmentation and sales analysis using RFM techniques.
+- **Text Summarizer:** NLP-based text summarisation application built with Python and Flask.
+
+### 📚 Currently Learning
+
+- Data Engineering fundamentals
+- Apache Spark and PySpark
+- AWS cloud services
+- Advanced SQL and Python
+- Building end-to-end ETL pipelines
+
+### 📫 Connect With Me
+
+- **Email:** [mshreedhar6@gmail.com](mailto:mshreedhar6@gmail.com)
+- **GitHub:** [@SHREEDHAR20](https://github.com/SHREEDHAR20)
+- **LinkedIn:** [Add your LinkedIn profile URL here]
+
+---
+
+*Interested in building reliable data solutions and turning raw data into meaningful insights.*
